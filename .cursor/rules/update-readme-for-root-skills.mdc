@@ -1,0 +1,18 @@
+---
+description: Keep README skill descriptions in sync with root skill folders
+alwaysApply: true
+---
+
+# README Skill Index
+
+When adding, renaming, or removing a root-level folder that represents a Cursor skill, update `README.md` in the same change.
+
+Use the existing `## Skills` list format:
+
+```markdown
+- `skill-folder-name` - concise description of what the skill does.
+```
+
+Derive the description from the skill's `SKILL.md` frontmatter and instructions when available. Keep descriptions short, user-facing, and consistent with the existing README tone.
+
+Do not list internal Cursor metadata folders such as `.cursor/`, `.git/`, or other non-skill directories.
